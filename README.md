@@ -6,7 +6,7 @@
 
 A detailed McDonnell Douglas MD-11 model created in Autodesk Fusion. It includes the fuselage, wings, tail, three engines, landing gear, windows, doors, and exterior surface details.
 
-The model can be examined and modified in Fusion or exchanged with other CAD and 3D-printing tools using the formats below.
+The model can be examined and modified in Fusion or exchanged with other CAD and 3D-printing tools using the formats below
 
 ## Files
 
